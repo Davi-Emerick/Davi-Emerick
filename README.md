@@ -14,13 +14,13 @@
 
 ## About Me
 
-I'm Davi Emerick, an Information Systems student based in Brazil. I got hooked on building software that actually solves real problems—whether that's automating messy document workflows with Python and AI, generating neural voice pipelines for games, or experimenting with low-level graphics tools.
+I'm Davi, an Information Systems student from Brazil. I got hooked on programming by building things I actually wanted to use, like modding games, automating repetitive workflows, and putting together programs to solve everyday problems. Lately I've been spending most of my time learning back-end development, experimenting with AI, and turning ideas into working code.
 
 ## Currently
 
-- Studying: Information Systems (B.S.) and sharpening JavaScript, SQL, and back-end architecture
-- Building: Back-end APIs, deterministic AI agents, and practical developer tools
-- Interested in: Back-end engineering, applied AI/LLMs, and systems automation
+- Studying: Information Systems and getting better at JavaScript, Python, and SQL
+- Building: Back-end projects, workflow automations, and AI tools
+- Interested in: Back-end development, applied AI, and game modding
 
 ## Tech Stack
 

@@ -1,23 +1,39 @@
-### Davi Emerick Colli
+<h1 align="center">Hey, I'm Davi 👋</h1>
 
-**Back-end & AI Developer** · Python · FastAPI · SQL · Guardrailed LLM Systems  
-Serra, ES, Brazil · **Fluent English** (3.5+ yrs US remote operations) · [LinkedIn](https://www.linkedin.com/in/daviemerickcolli/) · [mr.daviemerick@gmail.com](mailto:mr.daviemerick@gmail.com)
+<p align="center">
+  <a href="https://www.linkedin.com/in/daviemerickcolli/">
+    <img src="https://img.shields.io/badge/LinkedIn-Get%20in%20touch-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  &nbsp;
+  <a href="mailto:mr.daviemerick@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Get%20in%20touch-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
 
 ---
 
-Information Systems undergraduate building tested back-end APIs, relational data layers, and deterministic AI workflows. Before software development, I spent **3.5 years in remote US insurance operations** (~100 quotes & 50+ client calls/week across GoHighLevel CRM and carrier portals)—turning real compliance and intake bottlenecks into reliable software.
+## About Me
 
-### Featured Engineering Projects
+I'm Davi Emerick, an Information Systems student based in Brazil. I got hooked on building software that actually solves real problems—whether that's automating messy document workflows with Python and AI, generating neural voice pipelines for games, or experimenting with low-level graphics tools.
 
-| Project | Stack | Highlights |
-|---|---|---|
-| **[Clearance](https://github.com/Davi-Emerick/clearance)**<br>[Live Demo](https://clearance-desk.onrender.com) · [Swagger API](https://clearance-desk.onrender.com/docs) | `Python` `FastAPI` `SQLite` `Pydantic` `Docker` `Pytest` | Guardrailed 8-step LLM underwriting desk & GoHighLevel webhook API. Verbatim citation checks, prompt-injection defense, 6-carrier Python rater, **89 tests**, and **10/10 live accuracy** on local `qwen2.5:7b` (Ollama). |
-| **[Spoken Pages](https://github.com/Davi-Emerick/spoken-pages)** | `Python` `Piper TTS` `Wwise` `REDkit` | End-to-end neural speech synthesis & content-indexed game audio packaging pipeline with UI-synchronized playback control. Shipped and used by players. |
-| **[OpenWarp](https://github.com/Davi-Emerick/OpenWarp)** | `C++20` `DirectX 12` `ReShade SDK` `ImGui` `CMake` | Experimental DX12 ReShade add-on executing `0.2 ms` GPU depth reprojection on RTX 30-series hardware (`58.6 ms → 6.3 ms` turn latency under capped load) with a `1000 Hz` raw-input pipeline and frametime HUD. |
+## Currently
 
-### Core Stack
+- Studying: Information Systems (B.S.) and sharpening JavaScript, SQL, and back-end architecture
+- Building: Back-end APIs, deterministic AI agents, and practical developer tools
+- Interested in: Back-end engineering, applied AI/LLMs, and systems automation
 
-- **Languages:** Python · SQL · JavaScript · C++20
-- **Back-end & Data:** FastAPI · REST APIs · Pydantic v2 · SQLite · Relational Modeling · Webhooks · PDF Parsing (`pypdf`)
-- **AI & Quality:** Multi-LLM Tool Calling (Ollama, Gemini, OpenAI, xAI) · Deterministic Guardrails · LLM Evals · Docker · Pytest · GitHub Actions CI
-- **Operations & Spoken Languages:** GoHighLevel CRM · English (Fluent) · Portuguese (Native) · Spanish (Basic)
+## Tech Stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=py,fastapi,js,nodejs,cpp,sqlite,mongodb,docker,git,github" alt="Tech stack icons" />
+</p>
+
+## Contribution Snake
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Davi-Emerick/Davi-Emerick/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Davi-Emerick/Davi-Emerick/output/github-contribution-grid-snake.svg" />
+    <img alt="github contribution grid snake" src="https://raw.githubusercontent.com/Davi-Emerick/Davi-Emerick/output/github-contribution-grid-snake-dark.svg" />
+  </picture>
+</p>

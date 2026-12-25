@@ -25,7 +25,7 @@ I'm Davi Emerick, an Information Systems student based in Brazil. I got hooked o
 ## Tech Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=py,fastapi,js,nodejs,cpp,sqlite,mongodb,docker,git,github" alt="Tech stack icons" />
+  <img src="https://skillicons.dev/icons?i=py,fastapi,js,nodejs,sqlite,mongodb,docker,git,github" alt="Tech stack icons" />
 </p>
 
 ## Contribution Snake
